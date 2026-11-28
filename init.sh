@@ -207,7 +207,7 @@ exec java -jar /opt/bin/bundletool-all-1.18.3.jar "$@"
     yes | "$SDKMANAGER_BIN" --sdk_root="${ANDROID_SDK_ROOT}"         "platforms;android-36"         "platform-tools"         "build-tools;36.0.0"         "ndk;27.2.12479018"         "cmdline-tools;latest"
 
     # Эмулятор и системный образ весят ~2-3 ГБ. Раскомментируйте только если запускаете эмулятор внутри Docker:
-    # yes | "$SDKMANAGER_BIN" --sdk_root="${ANDROID_SDK_ROOT}" "emulator" "system-images;android-36;google_apis_playstore;x86_64"
+    yes | "$SDKMANAGER_BIN" --sdk_root="${ANDROID_SDK_ROOT}" "emulator" "system-images;android-36;google_apis_playstore;x86_64"
 
     apt-get remove -y --purge google-android-cmdline-tools-13.0-installer
     apt-get autoremove -y
