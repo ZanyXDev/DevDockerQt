@@ -276,9 +276,6 @@ if [[ "$RUN_BUILD_AMD64" = "1" ]]; then
     export PATH=$(echo "$PATH" | tr ':' '\n' | grep -v android | tr '\n' ':' | sed 's/:$//')
 
     START_TIME=$(date +%s)
-    echo '📦 Installing Mold linker...'
-    apt-get update
-    apt-get install -y mold
     SKIP_FLAGS=()
     for mod in "${DISABLED_MODULES[@]}"; do
         SKIP_FLAGS+=("-skip" "$mod")
