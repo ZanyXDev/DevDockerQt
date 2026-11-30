@@ -90,7 +90,7 @@ services:
       - ANDROID_ADB_SERVER_PORT=5037
       - CCACHE_DIR=/ccache
       - CCACHE_TEMPDIR=/ccache/tmp
-      - DISPLAY=:0
+      - DISPLAY=${DISPLAY}
       - XDG_RUNTIME_DIR=/tmp/runtime-developer
       - PULSE_SERVER=unix:/tmp/runtime-developer/pulse/native
       - PULSE_COOKIE=/tmp/pulseaudio.cookie
