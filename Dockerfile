@@ -174,7 +174,7 @@ RUN echo 'Acquire::Languages "none";' > /etc/apt/apt.conf.d/90nolanguages \
 RUN apt-get update && apt-get install -y --no-install-recommends \
     libgl1-mesa-dev libegl1-mesa-dev libgles2-mesa-dev \
     libx11-dev libxext-dev libxkbcommon-dev libvulkan-dev libssl-dev \
-    libxcb-cursor0 libxcb-icccm4 libxcb-image0 libxcb-keysyms1 \
+    libxcb-cursor0  libxcb-cursor-dev libxcb-icccm4 libxcb-image0 libxcb-keysyms1 \
     libxcb-randr0 libxcb-render0 libxcb-render-util0 libxcb-shape0 \
     libxcb-shm0 libxcb-sync1 libxcb-util1 libxcb-xfixes0 \
     libxcb-xinerama0 libxcb-xinput0 libxcb-xkb1 libxcb-glx0 libxcb-dri2-0 \
