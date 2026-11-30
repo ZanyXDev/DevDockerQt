@@ -27,7 +27,7 @@ RUN echo 'Acquire::Languages "none";' > /etc/apt/apt.conf.d/90nolanguages \
     software-properties-common gnupg ca-certificates apt-transport-https \
     build-essential cmake ninja-build git wget curl ccache pkg-config \
     flex bison gperf perl ruby zstd lzip autoconf libtool \
-    tzdata locales sudo tmux mold\
+    tzdata locales sudo tmux mold \
     python3 python3-dev python3-pip python3-venv python3-html5lib \
  && add-apt-repository -y ppa:deadsnakes/ppa \
  && apt-get update \

@@ -303,6 +303,7 @@ if [[ "$RUN_BUILD_AMD64" = "1" ]]; then
 
     # Количество потоков ограничено (по умолчанию 2), чтобы не упереться в лимит RAM контейнера
     BUILD_JOBS="${BUILD_JOBS:-$(nproc --ignore=1)}"
+    echo "Build jobs:${BUILD_JOBS}"
 
     cmake --build . --parallel "${BUILD_JOBS}"
     cmake --install .
